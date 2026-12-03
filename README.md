@@ -58,7 +58,7 @@ The iOS version of the cordova plugin only needs a few simple steps to deploy
 1. Unzip Foxit PDF SDK for iOS and copy libs folder into the component’s ios folder.
 (`/xxx/platforms/ios/`)
 
-Please use foxitpdfsdk_(version_no)_ios.zip from https://developers.foxitsoftware.com/pdf-sdk/ios/
+Please use foxitpdfsdk_(version_no)_ios.zip from https://developers.foxit.com/products/ios/
 
 2. Target -> General -> Embedded Binaries
 Add dynamic framework "FoxitRDK.framework" 、"uiextensionsDynamic.framework" and "FoxitPDFScanUI.framework"
@@ -87,7 +87,7 @@ Now that the preparatory work has been completed，you can use this plugin every
   android.enableJetifier=true
 ```
 
-2. Download `foxitpdfsdk_(version_no)_android.zip` from [https://developers.foxitsoftware.com/pdf-sdk/android/](https://developers.foxitsoftware.com/pdf-sdk/android/) (Please use the latest version 9.1)
+2. Download `foxitpdfsdk_(version_no)_android.zip` from [https://developers.foxit.com/products/android/](https://developers.foxit.com/products/android/) (Please use the latest version)
 
 3. Unzip `foxitpdfsdk_(version_no)_android.zip` and copy libs folder into the component’s android folder.
 `/xxx/platforms/android/`
